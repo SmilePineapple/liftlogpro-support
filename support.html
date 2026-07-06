@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiftLog Pro — Support</title>
+    <style>
+        :root {
+            --bg: #0c0c12;
+            --card: #181820;
+            --text: #f5f5f7;
+            --muted: #a0a0b0;
+            --accent: #4ac79c;
+            --border: #2a2a3a;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 24px 80px; }
+        .header { text-align: center; margin-bottom: 48px; }
+        .header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+        .header .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bg);
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+        }
+        .nav {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            margin-bottom: 48px;
+        }
+        .nav a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding: 8px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            transition: all 0.2s;
+        }
+        .nav a:hover { border-color: var(--accent); background: rgba(74,199,156,0.1); }
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+        .section h2 { font-size: 1.25rem; margin-bottom: 12px; }
+        .section h3 { font-size: 1rem; margin: 16px 0 8px; color: var(--accent); }
+        .section p { color: var(--muted); margin-bottom: 12px; }
+        .section ul { margin-left: 20px; margin-bottom: 12px; }
+        .section li { color: var(--muted); margin-bottom: 6px; }
+        .section strong { color: var(--text); }
+        .contact-card {
+            background: linear-gradient(135deg, rgba(74,199,156,0.15), rgba(74,199,156,0.05));
+            border: 1px solid var(--accent);
+            border-radius: 12px;
+            padding: 28px;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .contact-card h2 { margin-bottom: 8px; }
+        .contact-card p { margin-bottom: 16px; }
+        .contact-card a {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bg);
+            font-weight: 600;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+        .contact-card a:hover { opacity: 0.9; }
+        .faq-item { margin-bottom: 16px; }
+        .faq-item h3 { cursor: default; }
+        .faq-item p { padding-left: 12px; border-left: 2px solid var(--border); }
+        .footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 40px; }
+        .footer a { color: var(--accent); text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="badge">SUPPORT</div>
+            <h1>LiftLog Pro</h1>
+            <p style="color: var(--muted);">We're here to help</p>
+        </div>
+        <div class="nav">
+            <a href="index.html">Privacy Policy</a>
+            <a href="support.html">Support</a>
+        </div>
+
+        <div class="contact-card">
+            <h2>Get in Touch</h2>
+            <p>Questions, feedback, or need a hand? Email us anytime.</p>
+            <a href="mailto:jakedalerourke@gmail.com?subject=LiftLog%20Pro%20Support">jakedalerourke@gmail.com</a>
+        </div>
+
+        <div class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>How do I start a workout?</h3>
+                <p>Tap the lightning bolt icon on the Home tab, or use Siri by saying "Hey Siri, start a workout." Select a routine or start a blank workout, then log your sets as you go.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I log a set?</h3>
+                <p>During a workout, tap the weight or reps field, type your numbers, and tap the checkmark. Your rest timer starts automatically after each set.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Does LiftLog Pro work with Apple Watch?</h3>
+                <p>Yes! Start workouts, log sets, and view rest timers directly from your wrist. Workouts sync automatically between your iPhone and Apple Watch.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I sync with Apple Health?</h3>
+                <p>Go to Settings and enable HealthKit sync. All your workouts will automatically sync to Apple Health. You can disable this at any time.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I add widgets to my home screen?</h3>
+                <p>Long-press your home screen, tap the + button, search for LiftLog Pro, and choose from three widget styles: streak, volume, or quick start.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I cancel my subscription?</h3>
+                <p>Go to Settings &gt; Apple ID &gt; Subscriptions, find LiftLog Pro, and tap Cancel Subscription. You'll keep premium access until the end of your billing period.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Is my data backed up?</h3>
+                <p>Your workout data syncs through iCloud, so it's backed up automatically across your devices. You can also export your data from Settings at any time.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I delete my data?</h3>
+                <p>Delete individual workouts from the History tab by swiping left. To delete everything, delete the app from your device. All data is stored locally and in your iCloud — nothing is stored on our servers.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I use LiftLog Pro on iPad?</h3>
+                <p>Yes! LiftLog Pro is a universal app optimized for iPhone, iPad, and Apple Watch. Your data syncs across all devices via iCloud.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What is Progressive Overload?</h3>
+                <p>LiftLog Pro analyzes your recent performance and suggests weight and rep increases for your next workout. This helps you progressively overload your muscles for consistent strength gains.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Troubleshooting</h2>
+            <h3>Workout didn't sync to Apple Health</h3>
+            <p>Make sure HealthKit is enabled in Settings. Check Apple Health &gt; Sources &gt; LiftLog Pro to ensure all data types are enabled. Try finishing a new workout to trigger a sync.</p>
+            <h3>Apple Watch not connecting</h3>
+            <p>Ensure Bluetooth is on and your Apple Watch is paired. Open the LiftLog Pro app on your Watch directly. If issues persist, restart both devices.</p>
+            <h3>Widget not updating</h3>
+            <p>Remove and re-add the widget from your home screen. If the issue persists, open the app to refresh data, then check the widget again.</p>
+            <h3>Rest timer not working</h3>
+            <p>Check that notifications are enabled for LiftLog Pro in Settings &gt; Notifications. Also verify the rest timer is turned on in the app's Settings.</p>
+        </div>
+
+        <div class="section">
+            <h2>App Information</h2>
+            <ul>
+                <li><strong>App:</strong> LiftLog Pro</li>
+                <li><strong>Version:</strong> 1.0</li>
+                <li><strong>Developer:</strong> Jacob Rourke</li>
+                <li><strong>Platform:</strong> iPhone, iPad, Apple Watch</li>
+                <li><strong>iOS:</strong> 17.0+</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 LiftLog Pro. &middot; <a href="index.html">Privacy Policy</a> &middot; <a href="https://github.com/SmilePineapple/liftlogpro-support">Source</a></p>
+        </div>
+    </div>
+</body>
+</html>
